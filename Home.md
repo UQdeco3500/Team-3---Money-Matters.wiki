@@ -1,7 +1,6 @@
 Welcome to the Team-3---Money-Matters wiki!
 
 Table of Contents:
-* Stand-up 1
-* Stand-up 2
+* Stand-ups
 * Ethical Considerations
 * Design Process Overview
